@@ -1,0 +1,9 @@
+# 数据文件按字节原样存取，避免换行符被转换
+*.json -text
+*.jsonl -text
+
+# 文本文件统一 LF
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
