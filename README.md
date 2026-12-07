@@ -37,7 +37,7 @@ tools/validate.py             # 提交前校验脚本
 | 字段 | 值 |
 |---|---|
 | ID | `mirror` |
-| URL | `https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@main` |
+| URL | `https://cdn.jsdelivr.net/gh/starchushen114/PUNK-5tarchs-R-Review@main` |
 | 优先级 | `-1` |
 | 启用 | 开 |
 
@@ -54,12 +54,12 @@ tools/validate.py             # 提交前校验脚本
 
 | baseUrl | 说明 |
 |---|---|
-| `https://cdn.jsdelivr.net/gh/<user>/<repo>@main` | 官方 |
-| `https://fastly.jsdelivr.net/gh/<user>/<repo>@main` | Fastly 节点 |
-| `https://gcore.jsdelivr.net/gh/<user>/<repo>@main` | Gcore 节点 |
-| `https://testingcf.jsdelivr.net/gh/<user>/<repo>@main` | Cloudflare 节点 |
-| `https://raw.githack.com/<user>/<repo>/main` | githack |
-| `https://cdn.statically.io/gh/<user>/<repo>/main` | statically |
+| `https://cdn.jsdelivr.net/gh/starchushen114/PUNK-5tarchs-R-Review@main` | 官方 |
+| `https://fastly.jsdelivr.net/gh/starchushen114/PUNK-5tarchs-R-Review@main` | Fastly 节点 |
+| `https://gcore.jsdelivr.net/gh/starchushen114/PUNK-5tarchs-R-Review@main` | Gcore 节点 |
+| `https://testingcf.jsdelivr.net/gh/starchushen114/PUNK-5tarchs-R-Review@main` | Cloudflare 节点 |
+| `https://raw.githack.com/starchushen114/PUNK-5tarchs-R-Review/main` | githack |
+| `https://cdn.statically.io/gh/starchushen114/PUNK-5tarchs-R-Review/main` | statically |
 
 ### 更新数据后怎么让 CDN 立刻生效
 
@@ -67,7 +67,7 @@ tools/validate.py             # 提交前校验脚本
 
 1. 把 URL 里的 `@main` 换成 **commit SHA**（如 `@a1b2c3d`），永久不变、必然是最新的；
 2. 访问一次刷新接口：
-   `https://purge.jsdelivr.net/gh/<user>/<repo>@main/data/MotionProfile/index.json`
+   `https://purge.jsdelivr.net/gh/starchushen114/PUNK-5tarchs-R-Review@main/data/MotionProfile/index.json`
 
 App 端还要配合**下载缓存**页删除对应 key，或者等 `index.json` 的 1 天 / 轨迹本的 7 天过期。
 
